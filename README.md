@@ -57,3 +57,25 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+# Sistem Perpustakaan
+
+## Fitur
+- Login dan registrasi
+- Kelola data buku (admin) dan pencarian
+- Peminjaman dan pengembalian buku
+
+## Cara Menjalankan
+```bash
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate --seed
+npm run build
+php artisan serve
+```
+
+## Akun Demo (hanya untuk lokal)
+- Admin: admin@battle.com / password
+- Anggota: budi@battle.com / password
